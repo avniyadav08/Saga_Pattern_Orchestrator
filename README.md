@@ -2,7 +2,7 @@
 
 This project implements a fully functional Saga Architecture (Orchestrator Pattern) to manage distributed transactions across microservices.
 
-## Architecture Structure
+<!-- ## Architecture Structure -->
 
 - **Saga Orchestrator Service**: The central controller coordinating the transactional steps. Maintains local state in MongoDB and triggers rollback on failure.
 - **Order Service**: Creates an order. Compensating transaction cancels it.
